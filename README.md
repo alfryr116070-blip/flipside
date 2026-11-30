@@ -62,8 +62,8 @@ Opening `index.html` straight from disk will not work, because the browser block
 - Plain JavaScript and [three.js](https://threejs.org/) r170 (included in `lib/three/`). No engine, no bundler.
 - `index.html` holds the game: movement, gravity flip, shooting, bot AI, the shifting city, UI and audio.
 - `models_core.js`, `models_guns.js`, `chars/*.js`, `fptarms.js`: 3D models (GLB, base64-encoded so the game runs from a static host).
-- `tex.js`: textures. `anim.js`: animation and weapon stance data. `sfx.js`: sound effects. `i18n.js`: the five languages.
-- The city layout, buildings and cover are generated in code. The city ambience (traffic rumble, wind, neon hum) is synthesized live with the Web Audio API.
+- `tex.js`: textures. `anim.js`: animation and weapon stance data. `sfx.js`: sound effects. `vo_en.js`: voice lines. `music/`: soundtrack. `i18n.js`: the five languages.
+- The city layout, buildings and cover are generated in code. The city ambience (traffic rumble, wind, neon hum) is synthesized live with the Web Audio API. The in-match music is two tracks, one per city, that crossfade every time you flip.
 
 ## Credits and licenses
 
@@ -72,6 +72,7 @@ Opening `index.html` straight from disk will not work, because the browser block
 | Gunshots | The Free Firearm Sound Library (OpenGameArt) | CC0 |
 | Footsteps, impacts, shells, reload mechanics | Kenney, Impact Sounds | CC0 |
 | Bullet whiz, city ambience | Synthesized in code | Ours |
+| Soundtrack (6 tracks) and the English voice lines of Shade and Bulwark | Generated with Suno from our own prompts and scripts, then cut, looped and mixed by us | Generated on a paid Suno plan |
 | three.js | three.js authors | MIT (`lib/three/LICENSE`) |
 | Fonts | Noto Sans SC, Saira Condensed, and others via Google Fonts | SIL Open Font License |
 | Characters, guns, first-person arms, props | Generated with Tripo from our own concept art, then rigged, cleaned and animated by us | Ours |
@@ -84,6 +85,7 @@ We used AI tools in making this game:
 - **Code:** written with Claude (Anthropic), directed and play-tested by us.
 - **Concept art and textures:** Midjourney and Nano Banana Pro, from our own prompts and art direction.
 - **3D models:** Tripo, image-to-3D from that concept art, then cleaned up, re-rigged and animated in our own pipeline.
+- **Music and voice:** Suno, from our own prompts and scripts. We cut the seamless loops, split and processed the voice lines, and mixed everything ourselves.
 
 ---
 
