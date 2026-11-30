@@ -4,7 +4,7 @@
 
 Made for [GitHub Game Off 2026](https://itch.io/jam/game-off-2026), theme **SHIFT**.
 
-▶ **Play in your browser:** on itch.io (link added once the jam page is up).
+▶ **Play in your browser:** https://iaiyyyu.itch.io/flipside
 
 ![Flipside](docs/shot2.jpg)
 
